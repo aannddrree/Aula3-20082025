@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha página TOP</title>
+</head>
+<body>
+    <h1> Controle da Luz </h1>
+
+    <img id="lampada" src="https://www.w3schools.com/js/pic_bulboff.gif"
+     alt="Lâmpada Apagada" width="200">
+
+    <button id="btnLigar">Ligar</button>
+    <button id="btnDesligar">Desligar</button>
+    
+    <script>
+        const lampada = document.getElementById('lampada');
+        const btnLigar = document.getElementById('btnLigar');
+        const btnDesligar = document.getElementById('btnDesligar');
+
+        btnLigar.addEventListener('click', () => {
+            lampada.src = 'https://www.w3schools.com/js/pic_bulbon.gif';
+            lampada.alt = 'Lâmpada Ligada';
+        });
+
+        btnDesligar.addEventListener('click', () => {
+            lampada.src = 'https://www.w3schools.com/js/pic_bulboff.gif';
+            lampada.alt = 'Lâmpada Apagada';
+        });
+    </script>
+</body>
+</html>
